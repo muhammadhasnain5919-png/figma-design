@@ -1,0 +1,244 @@
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background: #fff;
+            color: #000;
+            line-height: 1.4
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 8%;
+            background: #fff
+        }
+
+        header nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #000;
+            font-size: 15px
+        }
+
+        .btn {
+            background: #000;
+            color: #fff;
+            padding: 12px 22px;
+            border-radius: 8px;
+            display: inline-block
+        }
+
+        .hero {
+            padding: 60px 8%;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px
+        }
+
+        .hero-left {
+            flex: 1;
+            min-width: 280px
+        }
+
+        .hero-left h1 {
+            font-size: 42px;
+            font-weight: 700;
+            margin: 0 0 20px
+        }
+
+        .hero-left p {
+            max-width: 420px;
+            margin-bottom: 25px
+        }
+
+        .hero-right img {
+            width: 100%;
+            max-width: 420px
+        }
+
+        .logos {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 40px 8%;
+            gap: 20px;
+            opacity: .7
+        }
+
+        .section-title {
+            padding: 20px 8%;
+            font-size: 20px;
+            font-weight: 700;
+            background: #e4ffe2;
+            width: max-content;
+            border-radius: 4px
+        }
+
+        .services-wrap {
+            padding: 20px 8%
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 20px
+        }
+
+        .service-box {
+            border: 2px solid #000;
+            border-radius: 18px;
+            padding: 25px;
+            position: relative;
+            min-height: 180px
+        }
+
+        .service-box h3 {
+            font-size: 20px;
+            font-weight: 600;
+            margin: 0 0 12px
+        }
+
+        .service-box a {
+            display: flex;
+            align-items: center;
+            margin-top: 20px;
+            text-decoration: none;
+            color: #000;
+            font-weight: 500;
+            gap: 10px
+        }
+
+        .process {
+            padding: 40px 8%
+        }
+
+        .process-title {
+            font-size: 26px;
+            font-weight: 700;
+            margin-bottom: 20px
+        }
+
+        .step {
+            border: 2px solid #000;
+            border-radius: 16px;
+            margin-bottom: 15px;
+            padding: 22px;
+            background: #f8f8f8;
+            cursor: pointer
+        }
+
+        .step.open {
+            background: #b5ff8b
+        }
+
+        .step-number {
+            font-size: 26px;
+            font-weight: 600
+        }
+
+        .step-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center
+        }
+
+        .step-content {
+            margin-top: 12px;
+            display: none
+        }
+
+        .step.open .step-content {
+            display: block
+        }
+
+        .contact {
+            padding: 40px 8%;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center
+        }
+
+        .contact-form {
+            flex: 1;
+            min-width: 300px;
+            border: 2px solid #000;
+            border-radius: 20px;
+            padding: 25px
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #000;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            font-size: 15px
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 14px;
+            background: #000;
+            color: #fff;
+            border-radius: 8px;
+            font-size: 16px
+        }
+
+        footer {
+            padding: 50px 8%;
+            background: #0f0f0f;
+            color: #fff;
+            margin-top: 40px
+        }
+
+        footer .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 25px
+        }
+
+        footer a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px
+        }
+
+        .subscribe {
+            display: flex;
+            gap: 10px
+        }
+
+        .subscribe input {
+            padding: 12px;
+            border-radius: 6px;
+            border: none;
+            width: 220px
+        }
+
+        .subscribe button {
+            padding: 12px 20px;
+            border: none;
+            background: #b5ff8b;
+            border-radius: 6px;
+            font-weight: 600
+        }
+
+        @media(max-width:768px) {
+            .hero {
+                flex-direction: column
+            }
+
+            .logos {
+                justify-content: center
+            }
+
+            .subscribe input {
+                width: 140px
+            }
+        }
